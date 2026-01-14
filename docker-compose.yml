@@ -1,0 +1,10 @@
+services:
+  mcp-server:
+    build: .
+    container_name: mitre-owasp-mcp
+    restart: unless-stopped
+    ports:
+      - "8082:8080"
+    environment:
+      NODE_ENV: production
+      MCP_PORT: 8080

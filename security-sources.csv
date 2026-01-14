@@ -1,0 +1,11 @@
+id,name,url,type,category
+mitre-enterprise,MITRE ATT&CK Enterprise,https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json,json,framework
+mitre-mobile,MITRE ATT&CK Mobile,https://raw.githubusercontent.com/mitre/cti/master/mobile-attack/mobile-attack.json,json,framework
+mitre-ics,MITRE ATT&CK ICS,https://raw.githubusercontent.com/mitre/cti/master/ics-attack/ics-attack.json,json,framework
+mitre-atlas-techniques,MITRE ATLAS Techniques,https://raw.githubusercontent.com/mitre-atlas/atlas-data/refs/heads/main/data/techniques.yaml,yaml,framework
+mitre-atlas-tactics,MITRE ATLAS Tactics,https://raw.githubusercontent.com/mitre-atlas/atlas-data/refs/heads/main/data/tactics.yaml,yaml,framework
+owasp-top10-2025,OWASP Top 10 2025,https://owasp.org/Top10/2025/0x00_2025-Introduction,webpage,guideline
+owasp-top10-2021,OWASP Top 10 2021,https://owasp.org/Top10/2021/A00_2021_Introduction,webpage,guideline
+owasp-top10-2017,OWASP Top 10 2017,https://owasp.org/www-project-top-ten/2017/Top_10,webpage,guideline
+owasp-top10-api-2023,OWASP API Security Top 10 2023,https://owasp.org/API-Security/editions/2023/en/0x11-t10/,webpage,guideline
+owasp-mcp-top10-2023,OWASP MCP Top 10 2023,https://owasp.org/www-project-mcp-top-10/,webpage,guideline

@@ -1,0 +1,50 @@
+{
+  "name": "mitre-owasp-mcp",
+  "version": "2.1.0",
+  "description": "MITRE ATT&CK & OWASP MCP Server - lightweight, no database required",
+  "author": "FRID IKS",
+  "license": "SEE LICENSE IN FRID-LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frid-iks-no/mitre-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mitre",
+    "attack",
+    "owasp",
+    "security",
+    "copilot",
+    "vscode"
+  ],
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node build/index.js",
+    "dev": "ts-node --esm src/index.ts",
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "docker:build": "docker build -t mitre-owasp-mcp .",
+    "docker:run": "docker run -p 8082:8080 mitre-owasp-mcp",
+    "docker:up": "docker-compose up -d --build",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "cheerio": "^1.0.0",
+    "csv-parse": "^5.5.6",
+    "express": "^4.20.0",
+    "express-rate-limit": "^7.1.5",
+    "js-yaml": "^4.1.1",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.4.5"
+  }
+}
